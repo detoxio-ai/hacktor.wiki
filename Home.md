@@ -1,4 +1,4 @@
-### Developer Note: Adding a New Prompts Attack Modules
+### Adding a New Prompts Attack Modules
 
 #### **Step 1: Update the `MODULES_LINEAGE_MAP`**
 The `MODULES_LINEAGE_MAP` is the central mapping for all prompt categories and their corresponding lineage identifiers. This ensures consistency across various components of the system.
